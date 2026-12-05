@@ -8,7 +8,6 @@ const SITE = {
   brand: "Rosieskii",
   email: "roslinetimawillie@gmail.com",
   github: "https://github.com/roslinetimawillie-lgtm",
-  resume: "assets/documents/Rosline-Tima-Willie-Resume.pdf",
 };
 
 const PAGES = [
@@ -150,7 +149,6 @@ function renderHeader() {
         <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
           ${icon("moon", "i-moon")}${icon("sun", "i-sun")}
         </button>
-        <a class="btn btn-light btn-sm nav-cta" href="${SITE.resume}" download data-resume>${icon("download")}Resume</a>
         <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">${icon("menu")}</button>
       </div>
     </nav>
@@ -288,7 +286,7 @@ function initBackToTop() {
   $$("[data-back-top]").forEach((x) => x.addEventListener("click", (e) => { e.preventDefault(); b.click(); }));
 }
 
-/* ---------- 11. Missing links / resume feedback ---------- */
+/* ---------- 11. Missing links feedback ---------- */
 function initPlaceholders() {
   document.addEventListener("click", (e) => {
     const m = e.target.closest("[data-missing]");
@@ -297,7 +295,6 @@ function initPlaceholders() {
       const kind = m.dataset.missing;
       toast(`${kind === "github" ? "GitHub" : "This"} link will be added soon (edit SITE in js/main.js).`, "info");
     }
-    if (e.target.closest("[data-resume]")) toast("Downloading resume (placeholder file, to be replaced with the final resume).", "download");
   });
 }
 

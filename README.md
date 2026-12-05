@@ -17,7 +17,6 @@ Then open http://localhost:5520
 | What | Where |
 |---|---|
 | Email, GitHub | `SITE` object at the top of `js/main.js` (all pages update) |
-| Resume | `assets/documents/Rosline-Tima-Willie-Resume.pdf` (keep the same name) |
 | Photos, screenshots, diagrams, artwork | `assets/images/`, `assets/projects/`, `assets/images/creative/`. Each placeholder SVG shows its own path. Put your image there and change the `src` extension (e.g. `.svg` → `.jpg`) |
 | Videos | `assets/videos/signbim-demo.mp4` and `assets/videos/hand-animation.mp4` |
 | Personal contributions (projects 2–4) | `projects.html`, look for `[Add your personal contribution…]` |
