@@ -19,7 +19,6 @@ Then open http://localhost:5520
 | Email, GitHub | `SITE` object at the top of `js/main.js` (all pages update) |
 | Resume | `assets/documents/Rosline-Tima-Willie-Resume.pdf` (keep the same name) |
 | Photos, screenshots, diagrams, artwork | `assets/images/`, `assets/projects/`, `assets/images/creative/`. Each placeholder SVG shows its own path. Put your image there and change the `src` extension (e.g. `.svg` → `.jpg`) |
-| SignBIM 3D model | Copy your GLB to `assets/models/`, then change `src="assets/models/demo-hand.glb"` in `index.html`, `projects.html` and `creative.html` |
 | Videos | `assets/videos/signbim-demo.mp4` and `assets/videos/hand-animation.mp4` |
 | Personal contributions (projects 2–4) | `projects.html`, look for `[Add your personal contribution…]` |
 | Skills / qualities text | Data arrays at the bottom of `skills.html` and `qualities.html` |

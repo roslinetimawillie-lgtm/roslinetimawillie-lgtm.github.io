@@ -17,7 +17,6 @@ const PAGES = [
   { id: "education", href: "education.html", label: "Education", icon: "grad" },
   { id: "skills", href: "skills.html", label: "Skills", icon: "code" },
   { id: "projects", href: "projects.html", label: "Projects", icon: "folder" },
-  { id: "creative", href: "creative.html", label: "Creative Works", icon: "palette" },
   { id: "qualities", href: "qualities.html", label: "Qualities", icon: "sparkles" },
   { id: "contact", href: "contact.html", label: "Contact", icon: "mail" },
 ];
