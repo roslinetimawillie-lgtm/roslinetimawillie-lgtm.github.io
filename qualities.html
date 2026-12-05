@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Qualities · Rosline Tima Willie | Rosieskii Portfolio</title>
+  <meta name="description" content="Personal qualities, career objective and future goals of Rosline Tima Willie.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('rtw-theme')||'light'}catch(e){}</script>
+</head>
+<body data-page="qualities">
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="shape shape-blob" style="top:-40px;left:14%" aria-hidden="true"></div>
+      <div class="shape shape-ring" style="top:30%;right:9%" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Meet the Person</span>
+        <h1 id="page-title">Personal <span class="accent-text">Qualities</span></h1>
+        <p class="lead">Eight qualities that guide how I learn, collaborate and build.</p>
+        <p class="crumbs"><a href="index.html">Home</a> / Personal Qualities</p>
+      </div>
+    </section>
+
+    <!-- QUALITIES BOARD (template pinned poster board) -->
+    <section class="section" aria-labelledby="q-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pinned to My Board</span>
+          <h2 id="q-title">What I Bring</h2>
+          <p>Hover over a note to lift it, and select <strong>Read more</strong> to expand it.</p>
+          <button class="btn btn-soft btn-sm" type="button" data-expand-all="board"><span data-icon="layers"></span><span class="label-text">Expand all</span></button>
+        </div>
+        <div class="board reveal" id="board">
+          <div class="grid grid-4" id="notes"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER OBJECTIVE -->
+    <section class="section section-alt" aria-labelledby="obj-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Looking Ahead</span>
+          <h2 id="obj-title">Career Objective</h2>
+        </div>
+        <figure class="card objective reveal" style="margin:0">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <div>
+            <blockquote>My career objective is to become a skilled software developer who can create innovative, functional and user-friendly digital solutions. I aim to gain practical industry experience, strengthen my technical abilities and contribute to meaningful technology projects.</blockquote>
+            <figcaption style="margin-top:1rem;color:var(--text-muted);font-size:.9rem">Rosline Tima Willie · Software Development Student, UTeM</figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- GOALS -->
+    <section class="section" aria-labelledby="goal-title">
+      <div class="container" style="max-width:900px">
+        <div class="section-head reveal">
+          <span class="eyebrow">Personal Development</span>
+          <h2 id="goal-title">Future Goals</h2>
+          <p>The steps I am working towards, drawn from my career objective.</p>
+        </div>
+        <ol class="goals">
+          <li class="card card-hover goal reveal"><div><h3>Gain practical industry experience</h3><p>Apply classroom knowledge in a real working environment through an internship.</p></div><span class="tag">Next step</span></li>
+          <li class="card card-hover goal reveal"><div><h3>Strengthen technical abilities</h3><p>Keep improving programming, database and software engineering skills.</p></div><span class="tag">Ongoing</span></li>
+          <li class="card card-hover goal reveal"><div><h3>Grow in UI/UX &amp; creative technology</h3><p>Combine design and multimedia, such as 3D, with user-friendly software.</p></div><span class="tag">Ongoing</span></li>
+          <li class="card card-hover goal reveal"><div><h3>Contribute to meaningful projects</h3><p>Build innovative, functional digital solutions that help people.</p></div><span class="tag">Long-term</span></li>
+        </ol>
+        <div class="next-page">
+          <a class="btn btn-outline" href="creative.html"><span data-icon="arrowL"></span>Creative Works</a>
+          <a class="btn" href="contact.html">Let's Connect<span data-icon="arrowR"></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script>
+    const QUALITIES = [
+      ["Creativity", "palette", "Ideas with imagination", "I enjoy exploring new ideas and combining creativity with technology to develop visually appealing solutions."],
+      ["Problem-Solving", "puzzle", "Logical and curious", "I approach challenges logically and continuously explore possible solutions to technical problems."],
+      ["Teamwork", "users", "Better together", "I value collaboration, communication and sharing ideas when working on group projects."],
+      ["Discipline", "clock", "Organised and on time", "I strive to manage my responsibilities effectively and complete tasks within the given deadlines."],
+      ["Willingness to Learn", "bookOpen", "Always learning", "I am eager to explore new technologies and continuously improve my knowledge and technical skills."],
+      ["Adaptability", "refresh", "Open to change", "I am willing to adapt to new environments, tools and challenges throughout my learning journey."],
+      ["Attention to Detail", "eye", "Care in every pixel", "I pay attention to the organisation, functionality and visual presentation of my work."],
+      ["Perseverance", "mountain", "Keep going", "I continue learning and exploring alternative solutions when facing difficulties in academic and technical projects."],
+    ];
+    document.getElementById("notes").innerHTML = QUALITIES.map(([t, i, s, d], k) => `
+      <article class="note">
+        <span class="pin l" aria-hidden="true"></span><span class="pin r" aria-hidden="true"></span>
+        <div class="label">Quality ${String(k + 1).padStart(2, "0")}</div>
+        <div class="ill" data-icon="${i}" aria-hidden="true"></div>
+        <h3>${t}</h3>
+        <p class="short">${s}</p>
+        <button class="more-btn" type="button" data-expand aria-expanded="false" aria-controls="q-${k}"><span class="label-text">Read more</span><span data-icon="chevD"></span></button>
+        <div class="collapse" id="q-${k}"><div><p class="desc">${d}</p></div></div>
+      </article>`).join("");
+  </script>
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>

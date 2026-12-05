@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technical Skills · Rosline Tima Willie | Rosieskii Portfolio</title>
+  <meta name="description" content="Programming languages, development tools and technical knowledge explored by Rosline Tima Willie during her Computer Science studies.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('rtw-theme')||'light'}catch(e){}</script>
+</head>
+<body data-page="skills">
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="shape shape-blob" style="top:-50px;right:12%" aria-hidden="true"></div>
+      <div class="shape shape-ring" style="bottom:20px;left:10%" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Technical Skills</span>
+        <h1 id="page-title">My <span class="accent-text">Toolkit</span></h1>
+        <p class="lead">Technologies and skills I have explored throughout my academic journey, through coursework, labs and projects.</p>
+        <p class="crumbs"><a href="index.html">Home</a> / Skills</p>
+      </div>
+    </section>
+
+    <!-- LOGO GRID -->
+    <section class="section" aria-labelledby="logo-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">At a Glance</span>
+          <h2 id="logo-title">Technologies I've Worked With</h2>
+          <p>Programming languages and tools from my coursework and academic projects.</p>
+        </div>
+        <ul class="logo-grid reveal" id="logo-grid" style="list-style:none;padding:0;margin:0" aria-label="Technology logos"></ul>
+        <p class="placeholder-note" style="margin:1.2rem auto 0;display:flex;width:max-content;max-width:100%"><span data-icon="info"></span>Monogram badges stand in for official technology logos.</p>
+      </div>
+    </section>
+
+    <!-- SKILL CARDS -->
+    <section class="section section-alt" aria-labelledby="cards-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Explore by Category</span>
+          <h2 id="cards-title">Skill Cards</h2>
+          <p>Filter by category and open a card to read how I used each skill.</p>
+        </div>
+        <div class="notice reveal" role="note"><span data-icon="info"></span><p style="margin:0">These are technologies and concepts I have <strong>explored and practised as a student</strong>. They are not ratings of expert-level proficiency, and I keep learning every semester.</p></div>
+
+        <div class="filters" role="group" aria-label="Filter skills by category" data-filter-group="skills-grid" data-status="skills-status">
+          <button class="filter-btn" type="button" data-filter="all">All Skills</button>
+          <button class="filter-btn" type="button" data-filter="programming">Programming</button>
+          <button class="filter-btn" type="button" data-filter="web">Web</button>
+          <button class="filter-btn" type="button" data-filter="database">Database</button>
+          <button class="filter-btn" type="button" data-filter="design">Design &amp; 3D</button>
+          <button class="filter-btn" type="button" data-filter="tools">Development Tools</button>
+          <button class="filter-btn" type="button" data-filter="knowledge">Technical Knowledge</button>
+        </div>
+        <p class="filter-status" id="skills-status" aria-live="polite"></p>
+
+        <div class="grid grid-3" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- KNOWLEDGE SUMMARY -->
+    <section class="section" aria-labelledby="sum-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How It Connects</span>
+          <h2 id="sum-title">Skills in Action</h2>
+          <p>Where these skills come together in my projects.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card card-hover reveal" href="projects.html" style="text-decoration:none;color:inherit"><span class="icon-badge" data-icon="cube"></span><h3>Web + 3D</h3><p style="color:var(--text-muted);font-size:.92rem">PHP, MySQL, JavaScript and Blender in the SignBIM Learning System.</p><span class="tag">See SignBIM →</span></a>
+          <a class="card card-hover reveal" data-delay="1" href="projects.html" style="text-decoration:none;color:inherit"><span class="icon-badge" data-icon="list"></span><h3>C++ + Algorithms</h3><p style="color:var(--text-muted);font-size:.92rem">Linked lists, stacks, queues and BSTs in the Music Library Management System.</p><span class="tag">See Music Library →</span></a>
+          <a class="card card-hover reveal" data-delay="2" href="projects.html" style="text-decoration:none;color:inherit"><span class="icon-badge" data-icon="cpu"></span><h3>Java + LLM</h3><p style="color:var(--text-muted);font-size:.92rem">A Java processing service and a local LLM turning transcripts into JSON in MasakGramPrompt.</p><span class="tag">See MasakGramPrompt →</span></a>
+        </div>
+        <div class="next-page">
+          <a class="btn btn-outline" href="education.html"><span data-icon="arrowL"></span>Education</a>
+          <a class="btn" href="projects.html">Academic Projects<span data-icon="arrowR"></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script>
+    /* Skill data: edit here. "c" = categories used by the filters. */
+    const SKILLS = [
+      { n: "C++", g: "C++", bg: "#00599C", c: "programming", t: "Programming Language", d: "Used to build console applications, including the Bakery Ordering System and the Music Library Management System, where I implemented data structures." },
+      { n: "Java", g: "Jv", bg: "#E76F00", c: "programming", t: "Programming Language", d: "Explored through object-oriented programming coursework, and used to build the processing service in MasakGramPrompt that works with a local LLM." },
+      { n: "Python", g: "Py", bg: "#3776AB", c: "programming", t: "Programming Language", d: "Explored for writing clear scripts and practising problem-solving and programming fundamentals." },
+      { n: "Kotlin", g: "Kt", bg: "#7F52FF", c: "programming", t: "Programming Language", d: "Explored with Android Studio through mobile application development coursework." },
+      { n: "PHP", g: "php", bg: "#777BB4", c: "programming web", t: "Programming Language", d: "Used for server-side logic in the SignBIM Learning System, including lesson management features." },
+      { n: "HTML", g: "5", bg: "#E34F26", c: "programming web", t: "Markup Language", d: "Used to structure web pages for SignBIM and for this portfolio website, with semantic and accessible markup." },
+      { n: "CSS", g: "3", bg: "#1572B6", c: "programming web design", t: "Stylesheet Language", d: "Used to create responsive layouts, consistent visual styles and dark/light themes." },
+      { n: "JavaScript", g: "JS", bg: "#F7DF1E", fg: "#34303D", c: "programming web", t: "Programming Language", d: "Used for interactivity such as 3D model controls in SignBIM and filters, lightboxes and validation on this site." },
+      { n: "SQL", g: "SQL", bg: "#6750A4", c: "programming database", t: "Query Language", d: "Used to create tables and write queries in MySQL and Oracle SQL database projects." },
+      { n: "Visual Studio", g: "VS", bg: "#5C2D91", c: "tools", t: "Development Tool", d: "IDE used for writing, compiling and debugging C++ programs." },
+      { n: "Visual Studio Code", g: "VSC", bg: "#007ACC", c: "tools web", t: "Development Tool", d: "Lightweight code editor used for web development with HTML, CSS, JavaScript and PHP." },
+      { n: "Android Studio", g: "AS", bg: "#3DDC84", fg: "#1E1A24", c: "tools", t: "Development Tool", d: "IDE used to design layouts, write Kotlin code and test Android apps on an emulator." },
+      { n: "Blender", g: "Bl", bg: "#E87D0D", c: "tools design", t: "3D Creation Tool", d: "Used to model and animate 3D hand gestures for the SignBIM Learning System." },
+      { n: "MySQL", g: "My", bg: "#00758F", c: "tools database", t: "Database System", d: "Used as the database for the SignBIM Learning System and the Bakery Ordering System." },
+      { n: "Oracle SQL", g: "Or", bg: "#C74634", c: "tools database", t: "Database System", d: "Explored through database systems coursework for creating tables and writing SQL queries." },
+      { n: "Git and GitHub", g: "Git", bg: "#F05032", c: "tools", t: "Version Control", d: "Used to track changes and manage source code for academic projects." },
+      { n: "Draw.io", g: "D", bg: "#F08705", c: "tools design", t: "Diagramming Tool", d: "Used to draw ERDs, workflow diagrams and system models for the Bakery Ordering System." },
+      { n: "VirtualBox", g: "VB", bg: "#183A61", c: "tools", t: "Virtualisation Tool", d: "Used to run virtual machines for operating systems coursework and practical lab activities." },
+      { n: "Software Development", i: "code", c: "knowledge", t: "Technical Knowledge", d: "Planning, building and testing applications across web, desktop and mobile platforms." },
+      { n: "Database Design", i: "database", c: "knowledge database", t: "Technical Knowledge", d: "Designing relational databases with ERDs, normalised tables and SQL queries." },
+      { n: "Object-Oriented Programming", i: "cube", c: "knowledge programming", t: "Technical Knowledge", d: "Applying classes, encapsulation, inheritance and polymorphism to structure programs." },
+      { n: "Data Structures and Algorithms", i: "list", c: "knowledge programming", t: "Technical Knowledge", d: "Implementing linked lists, stacks, queues and binary search trees, plus searching and sorting." },
+      { n: "Mobile Application Development", i: "phone", c: "knowledge", t: "Technical Knowledge", d: "Building Android apps with activities, navigation, layouts and data handling." },
+      { n: "Web Development", i: "monitor", c: "knowledge web", t: "Technical Knowledge", d: "Creating dynamic websites with PHP and MySQL, and responsive front-ends with HTML, CSS and JavaScript." },
+      { n: "UI/UX Design", i: "layout", c: "knowledge design", t: "Technical Knowledge", d: "Applying HCI principles such as consistency, feedback, affordance and accessibility to interfaces." },
+      { n: "System Modelling", i: "layers", c: "knowledge design", t: "Technical Knowledge", d: "Modelling systems with ERDs, workflow diagrams and other software engineering diagrams." },
+      { n: "3D Animation", i: "hand", c: "knowledge design", t: "Technical Knowledge", d: "Animating 3D hand models in Blender and exporting them as GLB files for the web." },
+      { n: "Software Testing", i: "checkCircle", c: "knowledge", t: "Technical Knowledge", d: "Checking that features work as intended and fixing issues found during development." },
+    ];
+    const langs = SKILLS.slice(0, 18);
+    document.getElementById("logo-grid").innerHTML = langs.map(s =>
+      `<li class="card card-hover tech"><span class="glyph" style="background:${s.bg};color:${s.fg || "#fff"}" aria-hidden="true">${s.g}</span>${s.n}</li>`).join("");
+    document.getElementById("skills-grid").innerHTML = SKILLS.map((s, k) => `
+      <article class="card card-hover skill-card reveal" data-category="${s.c}">
+        <div class="top">
+          ${s.g ? `<span class="glyph" style="background:${s.bg};color:${s.fg || "#fff"}" aria-hidden="true">${s.g}</span>` : `<span class="icon-badge" style="margin:0;width:50px;height:50px" data-icon="${s.i}"></span>`}
+          <div><h3>${s.n}</h3><span class="cat">${s.t}</span></div>
+        </div>
+        <button class="more-btn" type="button" data-expand aria-expanded="false" aria-controls="sk-${k}"><span class="label-text">Read more</span><span data-icon="chevD"></span></button>
+        <div class="collapse" id="sk-${k}"><div><p class="desc">${s.d}</p></div></div>
+      </article>`).join("");
+  </script>
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Rosline Tima Willie | Rosieskii Portfolio</title>
+  <meta name="description" content="Get in touch with Rosline Tima Willie about learning opportunities, collaborations and internships.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('rtw-theme')||'light'}catch(e){}</script>
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="shape shape-blob" style="top:-50px;right:14%" aria-hidden="true"></div>
+      <div class="shape shape-ring" style="bottom:10px;left:9%" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Let's Create Together</span>
+        <h1 id="page-title">Let's <span class="accent-text">Connect!</span></h1>
+        <p class="lead">I am open to learning opportunities, collaborations and future internship opportunities. Feel free to get in touch with me.</p>
+        <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact details and form">
+      <div class="container contact-grid">
+        <!-- INFO -->
+        <div class="reveal">
+          <span class="eyebrow">Contact Information</span>
+          <h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Reach Me Here</h2>
+          <ul class="contact-list">
+            <li><span class="icon-badge" data-icon="user"></span><div><small>Name</small><span class="val">Rosline Tima Willie</span></div></li>
+            <li><span class="icon-badge" data-icon="pin"></span><div><small>Location</small><span class="val">Miri, Sarawak, Malaysia</span></div></li>
+            <li><span class="icon-badge" data-icon="mail"></span><div style="min-width:0"><small>Personal Email</small><span class="val" data-email><span class="ph">[Insert professional email address]</span></span></div><button class="btn btn-sm btn-soft copy-btn" type="button" data-copy-email aria-label="Copy email address"><span data-icon="copy"></span>Copy</button></li>
+            <li><span class="icon-badge" data-icon="grad"></span><div style="min-width:0"><small>University Email</small><span class="val"><a href="mailto:B032410570@student.utem.edu.my">B032410570@student.utem.edu.my</a></span></div></li>
+            <li><span class="icon-badge" data-icon="github"></span><div style="min-width:0"><small>GitHub</small><span class="val" data-link="github"><span class="ph">[Insert GitHub profile link]</span></span></div></li>
+          </ul>
+          <div class="btn-row" style="margin-bottom:1.4rem">
+            <a class="btn" href="assets/documents/Rosline-Tima-Willie-Resume.pdf" download data-resume><span data-icon="download"></span>Download Resume</a>
+          </div>
+          <div class="socials" id="contact-socials"></div>
+        </div>
+
+        <!-- FORM (template form card with status pill) -->
+        <div class="card form-card reveal" data-delay="1">
+          <div class="fc-head">
+            <div><h2>Send a Message</h2><p>Fields marked <span aria-hidden="true">*</span> are required.</p></div>
+            <span class="status-pill">Demo form · not connected</span>
+          </div>
+          <form id="contact-form" novalidate aria-describedby="demo-note">
+            <p id="demo-note" class="notice" style="margin:0 0 1.2rem;max-width:none"><span data-icon="info"></span><span>This form is a <strong>demonstration</strong> of input validation. No backend is connected, so messages are <strong>not delivered</strong>. Please use email to reach me, or find my work on GitHub.</span></p>
+            <div class="form-feedback" id="form-feedback" role="alert" tabindex="-1"></div>
+            <div class="row-2">
+              <div class="field">
+                <label for="name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="name-err" placeholder="Your full name">
+                <p class="error" id="name-err"><span data-icon="alert"></span><span></span></p>
+              </div>
+              <div class="field">
+                <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="email-err" placeholder="name@example.com">
+                <p class="error" id="email-err"><span data-icon="alert"></span><span></span></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+              <input id="subject" name="subject" type="text" required aria-required="true" aria-describedby="subject-err" placeholder="e.g. Internship opportunity">
+              <p class="error" id="subject-err"><span data-icon="alert"></span><span></span></p>
+            </div>
+            <div class="field">
+              <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" maxlength="1000" required aria-required="true" aria-describedby="message-err msg-count" placeholder="Write your message here…"></textarea>
+              <p class="error" id="message-err"><span data-icon="alert"></span><span></span></p>
+              <p class="hint"><span>At least 10 characters</span><span id="msg-count">0 / 1000</span></p>
+            </div>
+            <div class="btn-row">
+              <button class="btn" type="submit"><span data-icon="send"></span>Send Message</button>
+              <button class="btn btn-outline" type="reset"><span data-icon="refresh"></span>Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What I'm Open To</span>
+          <h2 id="how-title">Ways We Can Work Together</h2>
+        </div>
+        <div class="steps-mini">
+          <article class="card card-hover reveal"><span class="icon-badge" data-icon="briefcase" style="margin-inline:auto"></span><h3>Internships</h3><p>Future internship opportunities in software development.</p></article>
+          <article class="card card-hover reveal" data-delay="1"><span class="icon-badge" data-icon="users" style="margin-inline:auto"></span><h3>Collaborations</h3><p>Group projects and creative technology collaborations.</p></article>
+          <article class="card card-hover reveal" data-delay="2"><span class="icon-badge" data-icon="bulb" style="margin-inline:auto"></span><h3>Learning Opportunities</h3><p>Workshops, mentoring and chances to learn new skills.</p></article>
+        </div>
+        <div class="next-page">
+          <a class="btn btn-outline" href="qualities.html"><span data-icon="arrowL"></span>Personal Qualities</a>
+          <a class="btn btn-soft" href="#main" data-back-top><span data-icon="arrowUp"></span>Back to Top</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js?v=4"></script>
+  <script>
+    document.getElementById("contact-socials").innerHTML =
+      socialLink("github", "GitHub") + '<small>Social media links</small>';
+  </script>
+</body>
+</html>

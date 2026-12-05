@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Placeholder: Bakery System Screenshot">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8E0F7"/><stop offset="1" stop-color="#FBF9F5"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#A18AC9" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1000" fill="url(#g)"/><rect width="1600" height="1000" fill="url(#d)"/>
+<circle cx="1376" cy="180" r="220" fill="#A18AC9" opacity=".18"/>
+<circle cx="192" cy="880" r="160" fill="#6750A4" opacity=".08"/>
+<rect x="14" y="14" width="1572" height="972" rx="18" fill="none" stroke="#A18AC9" stroke-width="2" stroke-dasharray="10 8"/>
+<g transform="translate(800 412) scale(2.38)"><path d="M-14 -20 L-34 0 L-14 20 M14 -20 L34 0 L14 20 M6 -26 L-6 26" fill="none" stroke="#6750A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="800" y="577" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="55" fill="#34303D">Bakery System Screenshot</text>
+<text x="800" y="643" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="33" fill="#6750A4">Placeholder · replace projects/bakery-screen.svg</text>
+</svg>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creative Works · Rosline Tima Willie | Rosieskii Portfolio</title>
+  <meta name="description" content="Creative works by Rosline Tima Willie: 3D modelling and animation, educational digital content, drawing and illustration, and creative journaling.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('rtw-theme')||'light'}catch(e){}</script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body data-page="creative">
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="shape shape-blob" style="top:-50px;right:16%" aria-hidden="true"></div>
+      <div class="shape shape-ring" style="bottom:10px;left:8%" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Creativity Beyond Code</span>
+        <h1 id="page-title">Creative <span class="accent-text">Works</span></h1>
+        <p class="lead">3D modelling, educational digital content, drawing and journaling: the creative side that shapes how I design software.</p>
+        <p class="crumbs"><a href="index.html">Home</a> / Creative Works</p>
+      </div>
+    </section>
+
+    <!-- 4 CATEGORIES -->
+    <section class="section" aria-labelledby="cat-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Four Creative Paths</span>
+          <h2 id="cat-title">What I Create</h2>
+        </div>
+        <div class="creative-intro">
+          <article class="card card-hover reveal"><span class="icon-badge" data-icon="cube"></span><h3>3D Modelling &amp; Animation</h3><p>"Exploring 3D modelling and animation using Blender, particularly animated hand gestures for educational applications."</p><a class="btn btn-sm btn-soft" href="#three-d">Explore 3D</a></article>
+          <article class="card card-hover reveal" data-delay="1"><span class="icon-badge" data-icon="bookOpen"></span><h3>Educational Digital Content</h3><p>"Experience in promoting digital educational materials for young learners through WaszaEduKids."</p><a class="btn btn-sm btn-soft" href="#gallery" data-jump="edu">View Content</a></article>
+          <article class="card card-hover reveal" data-delay="2"><span class="icon-badge" data-icon="pen"></span><h3>Drawing &amp; Illustration</h3><p>"Drawing and illustration allow me to express my creativity, explore visual ideas and improve my attention to detail."</p><a class="btn btn-sm btn-soft" href="#gallery" data-jump="art">View Artwork</a></article>
+          <article class="card card-hover reveal" data-delay="3"><span class="icon-badge" data-icon="feather"></span><h3>Creative Journaling</h3><p>"I enjoy creative journaling as a way to organise my ideas, document experiences and plan personal goals."</p><a class="btn btn-sm btn-soft" href="#gallery" data-jump="journal">View Journals</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D SECTION -->
+    <section class="section darkroom" id="three-d" aria-labelledby="td-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Creative Work 01</span>
+          <h2 id="td-title">3D Modelling &amp; Animation</h2>
+          <p>Hand gesture models built in Blender for educational use. Rotate the model, play the gesture animation or watch the video.</p>
+        </div>
+        <div class="split reveal" style="align-items:stretch">
+          <div class="viewer" data-viewer>
+            <model-viewer src="assets/models/demo-hand.glb"
+              alt="Interactive 3D hand model created in Blender"
+              camera-controls touch-action="pan-y" camera-orbit="25deg 75deg 105%" data-orbit="25deg 75deg 105%"
+              shadow-intensity="0.8" exposure="1.05" interaction-prompt="none"></model-viewer>
+            <div class="viewer-status"><span class="live" aria-hidden="true"></span><span>Loading 3D model…</span></div>
+            <span class="viewer-help">Drag to rotate · scroll/pinch to zoom</span>
+            <div class="viewer-controls" role="toolbar" aria-label="3D hand model controls">
+              <button type="button" data-act="toggle" aria-label="Play animation"><span data-icon="play"></span></button>
+              <button type="button" data-act="rotate" aria-label="Toggle auto-rotate"><span data-icon="rotate"></span></button>
+              <button type="button" data-act="zoomIn" aria-label="Zoom in"><span data-icon="zoomIn"></span></button>
+              <button type="button" data-act="zoomOut" aria-label="Zoom out"><span data-icon="zoomOut"></span></button>
+              <button type="button" data-act="reset" aria-label="Reset view"><span data-icon="reset"></span></button>
+            </div>
+          </div>
+          <div class="video-wrap" data-video="assets/videos/hand-animation.mp4" style="aspect-ratio:auto;min-height:320px">
+            <video preload="none" poster="assets/images/creative/blender-anim-poster.svg" playsinline aria-label="Blender hand animation video">
+              <source src="assets/videos/hand-animation.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay">
+              <button class="play" type="button" aria-label="Play hand animation video"><span data-icon="play"></span></button>
+              <strong>Hand Animation Video</strong>
+              <small>Placeholder · add assets/videos/hand-animation.mp4</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery" aria-labelledby="gal-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Gallery</span>
+          <h2 id="gal-title">Creative Gallery</h2>
+          <p>Filter by category and click any image to open it full screen. Use the arrow keys or swipe to move between images.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter gallery by category" data-filter-group="masonry" data-status="gal-status">
+          <button class="filter-btn" type="button" data-filter="all">All Works</button>
+          <button class="filter-btn" type="button" data-filter="three-d">3D &amp; Animation</button>
+          <button class="filter-btn" type="button" data-filter="edu">Educational Content</button>
+          <button class="filter-btn" type="button" data-filter="art">Drawing &amp; Illustration</button>
+          <button class="filter-btn" type="button" data-filter="journal">Journaling</button>
+        </div>
+        <p class="filter-status" id="gal-status" aria-live="polite"></p>
+
+        <div class="masonry" id="masonry">
+          <figure class="m-item reveal" data-category="three-d"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Blender workspace (placeholder)"><img src="assets/images/creative/blender-workspace.svg" alt="Blender workspace screenshot (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Blender Workspace</strong><span>3D</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="art"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Original artwork (placeholder)"><img src="assets/images/creative/art-1.svg" alt="Original artwork (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Original Artwork</strong><span>Drawing</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="edu"><button class="zoomable" type="button" data-lightbox="creative" data-caption="WaszaEduKids promotional poster (placeholder)"><img src="assets/images/creative/wasza-poster-1.svg" alt="WaszaEduKids promotional poster (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Promotional Poster</strong><span>Edu Content</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="journal"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Journal layout (placeholder)"><img src="assets/images/creative/journal-1.svg" alt="Journal layout photograph (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Journal Layout</strong><span>Journaling</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="three-d"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Hand model render (placeholder)"><img src="assets/images/creative/hand-render-1.svg" alt="3D hand model render (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Hand Model Render</strong><span>3D</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="art"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Sketchbook page (placeholder)"><img src="assets/images/creative/sketchbook-1.svg" alt="Sketchbook page (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Sketchbook Page</strong><span>Drawing</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="edu"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Educational material preview (placeholder)"><img src="assets/images/creative/wasza-material.svg" alt="Educational material preview (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Material Preview</strong><span>Edu Content</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="journal"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Creative planning page (placeholder)"><img src="assets/images/creative/planning-1.svg" alt="Creative planning page (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Planning Page</strong><span>Journaling</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="art"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Illustration (placeholder)"><img src="assets/images/creative/art-2.svg" alt="Illustration (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Illustration</strong><span>Drawing</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="three-d"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Hand gesture render (placeholder)"><img src="assets/images/creative/hand-render-2.svg" alt="Hand gesture render (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Gesture Render</strong><span>3D</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="edu"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Digital marketing design (placeholder)"><img src="assets/images/creative/wasza-marketing.svg" alt="Digital marketing design (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Marketing Design</strong><span>Edu Content</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="journal"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Journal spread (placeholder)"><img src="assets/images/creative/journal-2.svg" alt="Journal spread photograph (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Journal Spread</strong><span>Journaling</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="art"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Character illustration (placeholder)"><img src="assets/images/creative/art-3.svg" alt="Character illustration (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Character Study</strong><span>Drawing</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="edu"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Promotional poster (placeholder)"><img src="assets/images/creative/wasza-poster-2.svg" alt="Second promotional poster (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Promo Poster</strong><span>Edu Content</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="art"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Sketchbook study (placeholder)"><img src="assets/images/creative/sketchbook-2.svg" alt="Sketchbook study (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Sketchbook Study</strong><span>Drawing</span></figcaption></figure>
+          <figure class="m-item reveal" data-category="journal"><button class="zoomable" type="button" data-lightbox="creative" data-caption="Decorative design elements (placeholder)"><img src="assets/images/creative/decor-1.svg" alt="Decorative journaling elements (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button><figcaption><strong>Decorative Elements</strong><span>Journaling</span></figcaption></figure>
+        </div>
+
+        <div class="notice reveal" role="note" style="margin-top:2rem"><span data-icon="info"></span><p style="margin:0"><strong>About WaszaEduKids:</strong> my role was promoting digital educational materials for young learners. The educational materials themselves belong to their original creators, and I do not claim ownership or authorship of them.</p></div>
+
+        <div class="next-page">
+          <a class="btn btn-outline" href="projects.html"><span data-icon="arrowL"></span>Academic Projects</a>
+          <a class="btn" href="qualities.html">Personal Qualities<span data-icon="arrowR"></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js?v=4"></script>
+  <script>
+    /* Category cards jump to the gallery with the matching filter selected */
+    document.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", () => {
+      document.querySelector(`[data-filter="${a.dataset.jump}"]`)?.click();
+    }));
+  </script>
+</body>
+</html>

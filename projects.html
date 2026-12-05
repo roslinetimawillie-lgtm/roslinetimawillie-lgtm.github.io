@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academic Projects · Rosline Tima Willie | Rosieskii Portfolio</title>
+  <meta name="description" content="Four academic projects by Rosline Tima Willie: SignBIM Learning System, Bakery Ordering System, Music Library Management System and MasakGramPrompt.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('rtw-theme')||'light'}catch(e){}</script>
+</head>
+<body data-page="projects">
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="shape shape-blob" style="top:-40px;left:12%" aria-hidden="true"></div>
+      <div class="shape shape-ring" style="top:24%;right:7%" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">Featured Work</span>
+        <h1 id="page-title">Academic <span class="accent-text">Projects</span></h1>
+        <p class="lead">Four projects across web development, software engineering, data structures and distributed application development.</p>
+        <p class="crumbs"><a href="index.html">Home</a> / Projects</p>
+      </div>
+    </section>
+
+    <!-- PROJECT GRID -->
+    <section class="section" aria-labelledby="grid-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Project Showcase</span>
+          <h2 id="grid-title">Browse by Category</h2>
+          <p>Use the filters, then choose <strong>View Project</strong> to see the details of each project.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects by category" data-filter-group="project-grid" data-status="proj-status">
+          <button class="filter-btn" type="button" data-filter="all">All Projects</button>
+          <button class="filter-btn" type="button" data-filter="web">Web Development</button>
+          <button class="filter-btn" type="button" data-filter="se">Software Engineering</button>
+          <button class="filter-btn" type="button" data-filter="ds">Data Structures</button>
+          <button class="filter-btn" type="button" data-filter="dist">Distributed Systems</button>
+          <button class="filter-btn" type="button" data-filter="db">Database Systems</button>
+        </div>
+        <p class="filter-status" id="proj-status" aria-live="polite"></p>
+
+        <div class="grid projects-grid" id="project-grid">
+          <article class="card card-hover project-card featured reveal" data-category="web">
+            <div class="thumb"><img src="assets/projects/signbim-lesson.png" alt="SignBIM (BIM Learning Lab) home page with AI practice and 3D hand sign cards" style="object-position:left top"><span class="num-badge">01 · Featured</span></div>
+            <div class="body">
+              <span class="cat">Web Development &amp; 3D Animation</span>
+              <h3>SignBIM Learning System</h3>
+              <p>An interactive Malaysian Sign Language learning platform designed to help users learn sign language through animated 3D hand models and structured learning modules.</p>
+              <ul class="tag-list"><li class="tag">PHP</li><li class="tag">MySQL</li><li class="tag">JavaScript</li><li class="tag">Blender</li><li class="tag">GLB</li></ul>
+              <div class="actions"><button class="btn btn-sm" type="button" data-project="case-signbim"><span data-icon="eye"></span>View Project</button></div>
+            </div>
+          </article>
+          <article class="card card-hover project-card reveal" data-category="se db">
+            <div class="thumb"><img src="assets/projects/bakery-title.webp" alt="Bakery Ordering System project title slide"><span class="num-badge">02</span></div>
+            <div class="body">
+              <span class="cat">Software Engineering &amp; Database</span>
+              <h3>Bakery Ordering System</h3>
+              <p>Manages customer orders, menu items, payments and daily sales reports to improve operational efficiency.</p>
+              <ul class="tag-list"><li class="tag">C++</li><li class="tag">MySQL</li><li class="tag">Draw.io</li></ul>
+              <div class="actions"><button class="btn btn-sm" type="button" data-project="case-bakery"><span data-icon="eye"></span>View Project</button></div>
+            </div>
+          </article>
+          <article class="card card-hover project-card reveal" data-category="ds">
+            <div class="thumb"><img class="fit-contain" src="assets/projects/music-console.png" alt="Music Library console user menu with 15 options"><span class="num-badge">03</span></div>
+            <div class="body">
+              <span class="cat">Data Structures &amp; Algorithms</span>
+              <h3>Music Library Management System</h3>
+              <p>Organise songs, create playlists, search music and display trending songs using different data structures.</p>
+              <ul class="tag-list"><li class="tag">C++</li><li class="tag">Linked List</li><li class="tag">Stack</li><li class="tag">Queue</li><li class="tag">BST</li></ul>
+              <div class="actions"><button class="btn btn-sm" type="button" data-project="case-music"><span data-icon="eye"></span>View Project</button></div>
+            </div>
+          </article>
+          <article class="card card-hover project-card reveal" data-category="dist">
+            <div class="thumb"><img class="fit-contain" style="background:#fff" src="assets/projects/masakgram-batch-run.png" alt="MasakGramPrompt Batch Run screen with model selection, prompting techniques and execution status table"><span class="num-badge">04</span></div>
+            <div class="body">
+              <span class="cat">Distributed Application Development · 2026</span>
+              <h3>MasakGramPrompt</h3>
+              <p>A distributed nutritional analysis pipeline that extracts cooking ingredients and calculates structured nutritional facts from cooking video transcripts.</p>
+              <ul class="tag-list"><li class="tag">Java</li><li class="tag">Local LLM</li><li class="tag">JSON</li><li class="tag">Relational Database</li></ul>
+              <div class="actions"><button class="btn btn-sm" type="button" data-project="case-masakgram"><span data-icon="eye"></span>View Project</button></div>
+            </div>
+          </article>
+        </div>
+        <div class="next-page">
+          <a class="btn btn-outline" href="skills.html"><span data-icon="arrowL"></span>Technical Skills</a>
+          <a class="btn" href="creative.html">Creative Works<span data-icon="arrowR"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT DETAILS: hidden, used only to fill the "View Project" pop-ups -->
+    <section class="case-data" hidden aria-hidden="true">
+      <div class="container">
+
+        <!-- 1. SIGNBIM -->
+        <article class="card case reveal" id="case-signbim" aria-labelledby="t-signbim">
+          <div class="case-head">
+            <div><span class="tag">01 · Web Development and 3D Animation</span><h3 id="t-signbim">SignBIM Learning System</h3></div>
+            <div class="btn-row"><a class="btn btn-sm btn-outline" href="#" data-missing="github"><span data-icon="github"></span>GitHub (to be added)</a></div>
+          </div>
+          <p class="lead" style="margin-bottom:1.6rem">An interactive Malaysian Sign Language learning platform designed to help users learn sign language through animated 3D hand models and structured learning modules.</p>
+
+          <div class="case-grid">
+            <div><h4><span data-icon="target"></span>Objective</h4><p>To provide an engaging and accessible digital learning experience for Malaysian Sign Language learners.</p></div>
+            <div><h4><span data-icon="code"></span>Technologies Used</h4><ul class="tag-list"><li class="tag">PHP</li><li class="tag">MySQL</li><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li><li class="tag">Blender</li><li class="tag">GLB 3D Models</li></ul></div>
+            <div><h4><span data-icon="list"></span>Main Features</h4><ul><li>Interactive sign language learning modules</li><li>Animated 3D hand models</li><li>Alphabet learning</li><li>Lesson management</li><li>Admin and learner interfaces</li><li>Interactive model rotation</li><li>Animation playback</li></ul></div>
+            <div>
+              <h4><span data-icon="user"></span>Personal Contribution</h4><p>Developing and integrating 3D hand animations, working on lesson management interfaces and improving the presentation of sign language models.</p>
+              <h4 style="margin-top:1.2rem"><span data-icon="award"></span>Skills Gained</h4><p>Web development, 3D animation, multimedia integration and interface design.</p>
+            </div>
+          </div>
+          <div class="case-media">
+            <button class="zoomable" type="button" data-lightbox="signbim" data-caption="SignBIM learner home screen (placeholder)"><img src="assets/projects/signbim-home.svg" alt="SignBIM learner home screen (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button>
+            <button class="zoomable" type="button" data-lightbox="signbim" data-caption="BIM Learning Lab: lessons, AI practice and 3D hand sign demo"><img src="assets/projects/signbim-lesson.png" alt="BIM Learning Lab home page with AI practice and 3D hand sign cards"><span class="zoom-hint" data-icon="expand"></span></button>
+            <button class="zoomable" type="button" data-lightbox="signbim" data-caption="SignBIM admin lesson management (placeholder)"><img src="assets/projects/signbim-admin.svg" alt="SignBIM admin lesson management screen (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button>
+          </div>
+        </article>
+
+        <!-- 2. BAKERY -->
+        <article class="card case reveal" id="case-bakery" aria-labelledby="t-bakery">
+          <div class="case-head">
+            <div><span class="tag">02 · Software Engineering and Database Development</span><h3 id="t-bakery">Bakery Ordering System</h3></div>
+            <div class="btn-row"><a class="btn btn-sm btn-outline" href="#" data-missing="github"><span data-icon="github"></span>GitHub (to be added)</a></div>
+          </div>
+          <p class="lead" style="margin-bottom:1.6rem">A bakery ordering system designed to manage customer orders, menu items, payments and daily sales reports to improve operational efficiency.</p>
+          <div class="case-grid">
+            <div><h4><span data-icon="target"></span>Objective</h4><p>To reduce manual ordering errors and improve the organisation of bakery transactions.</p></div>
+            <div><h4><span data-icon="code"></span>Technologies Used</h4><ul class="tag-list"><li class="tag">C++</li><li class="tag">MySQL</li><li class="tag">Draw.io</li></ul></div>
+            <div><h4><span data-icon="list"></span>Main Features</h4><ul><li>Customer registration</li><li>Menu browsing</li><li>Order management</li><li>Automatic billing calculation</li><li>Payment management</li><li>Daily sales reporting</li><li>Staff and administrator modules</li></ul></div>
+            <div>
+              <h4><span data-icon="user"></span>Personal Contribution</h4><p class="placeholder-note"><span data-icon="pen"></span>[Add your personal contribution to this project]</p>
+              <h4 style="margin-top:1.2rem"><span data-icon="award"></span>Skills Gained</h4><p>Database management, system analysis, software engineering and application development.</p>
+            </div>
+          </div>
+          <div class="case-media">
+            <button class="zoomable" type="button" data-lightbox="bakery" data-caption="Bakery Ordering System: project title slide"><img src="assets/projects/bakery-title.webp" alt="Bakery Ordering System project title slide"><span class="zoom-hint" data-icon="expand"></span></button>
+            <button class="zoomable" type="button" data-lightbox="bakery" data-caption="Bakery Ordering System ERD (placeholder)"><img src="assets/projects/bakery-erd.svg" alt="Entity relationship diagram of the bakery system (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button>
+            <button class="zoomable" type="button" data-lightbox="bakery" data-caption="Ordering workflow diagram (placeholder)"><img src="assets/projects/bakery-workflow.svg" alt="Ordering workflow diagram (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button>
+          </div>
+        </article>
+
+        <!-- 3. MUSIC -->
+        <article class="card case reveal" id="case-music" aria-labelledby="t-music">
+          <div class="case-head">
+            <div><span class="tag">03 · Data Structures and Algorithms</span><h3 id="t-music">Music Library Management System</h3></div>
+            <div class="btn-row"><a class="btn btn-sm btn-outline" href="#" data-missing="github"><span data-icon="github"></span>GitHub (to be added)</a></div>
+          </div>
+          <p class="lead" style="margin-bottom:1.6rem">A music management system that allows users to organise songs, create playlists, search for music and display trending songs using different data structures.</p>
+          <div class="case-grid">
+            <div><h4><span data-icon="target"></span>Objective</h4><p>To demonstrate the practical application of data structures and algorithms in music library management.</p></div>
+            <div><h4><span data-icon="code"></span>Technologies Used</h4><ul class="tag-list"><li class="tag">C++</li><li class="tag">Linked List</li><li class="tag">Stack</li><li class="tag">Queue</li><li class="tag">Binary Search Tree</li></ul></div>
+            <div><h4><span data-icon="list"></span>Main Features</h4><ul><li>Add and delete songs</li><li>Search songs</li><li>Create and organise playlists</li><li>Sort songs</li><li>Playback queue</li><li>Recently played songs</li><li>Trending songs using Binary Search Tree</li></ul></div>
+            <div>
+              <h4><span data-icon="user"></span>Personal Contribution</h4><p class="placeholder-note"><span data-icon="pen"></span>[Add your personal contribution to this project]</p>
+              <h4 style="margin-top:1.2rem"><span data-icon="award"></span>Skills Gained</h4><p>Algorithm implementation, logical thinking, data organisation and problem-solving.</p>
+            </div>
+          </div>
+          <div class="grid grid-4" style="margin-top:1.6rem" aria-label="Data structures used">
+            <div class="card" style="padding:1.1rem;box-shadow:none"><span class="icon-badge" style="width:42px;height:42px" data-icon="list"></span><h4 style="margin:0">Linked List</h4><p style="font-size:.84rem;color:var(--text-muted);margin:.2rem 0 0">Song library &amp; playlists</p></div>
+            <div class="card" style="padding:1.1rem;box-shadow:none"><span class="icon-badge" style="width:42px;height:42px" data-icon="layers"></span><h4 style="margin:0">Stack</h4><p style="font-size:.84rem;color:var(--text-muted);margin:.2rem 0 0">Recently played songs</p></div>
+            <div class="card" style="padding:1.1rem;box-shadow:none"><span class="icon-badge" style="width:42px;height:42px" data-icon="music"></span><h4 style="margin:0">Queue</h4><p style="font-size:.84rem;color:var(--text-muted);margin:.2rem 0 0">Playback queue</p></div>
+            <div class="card" style="padding:1.1rem;box-shadow:none"><span class="icon-badge" style="width:42px;height:42px" data-icon="git"></span><h4 style="margin:0">Binary Search Tree</h4><p style="font-size:.84rem;color:var(--text-muted);margin:.2rem 0 0">Trending songs</p></div>
+          </div>
+          <div class="case-media">
+            <button class="zoomable" type="button" data-lightbox="music" data-caption="Music Library Management System: console user menu"><img class="fit-contain" src="assets/projects/music-console.png" alt="Music Library console user menu with 15 options"><span class="zoom-hint" data-icon="expand"></span></button>
+            <button class="zoomable" type="button" data-lightbox="music" data-caption="Data structure diagram (placeholder)"><img src="assets/projects/music-structures.svg" alt="Data structure diagram (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button>
+            <button class="zoomable" type="button" data-lightbox="music" data-caption="Trending songs binary search tree (placeholder)"><img src="assets/projects/music-bst.svg" alt="Binary search tree diagram for trending songs (placeholder)"><span class="zoom-hint" data-icon="expand"></span></button>
+          </div>
+        </article>
+
+        <!-- 4. MASAKGRAMPROMPT -->
+        <article class="card case reveal" id="case-masakgram" aria-labelledby="t-masakgram">
+          <div class="case-head">
+            <div><span class="tag">04 · Distributed Application Development · 2026</span><h3 id="t-masakgram">MasakGramPrompt: Distributed Nutritional Analysis Pipeline</h3></div>
+            <div class="btn-row"><a class="btn btn-sm btn-outline" href="#" data-missing="github"><span data-icon="github"></span>GitHub (to be added)</a></div>
+          </div>
+          <p class="lead" style="margin-bottom:1.6rem">An automated data-processing pipeline that extracts cooking ingredients and calculates structured nutritional facts directly from cooking video transcripts.</p>
+          <div class="case-grid">
+            <div><h4><span data-icon="target"></span>Objective</h4><p>To turn unstructured cooking video transcripts into clean, structured nutritional data automatically.</p></div>
+            <div><h4><span data-icon="code"></span>Technologies Used</h4><ul class="tag-list"><li class="tag">Java</li><li class="tag">Local Large Language Model (LLM)</li><li class="tag">Llama 3.2 3B Instruct</li><li class="tag">JSON</li><li class="tag">Relational Database</li></ul></div>
+            <div><h4><span data-icon="list"></span>Main Features</h4><ul><li>Transcript preview</li><li>Batch run across all 50 transcripts with one model</li><li>Prompting techniques: zero-shot, few-shot, chain-of-thought and structured output</li><li>Live execution status (pending, running, completed, failed)</li><li>Ground truth vs LLM result comparison</li><li>Nutritional fact sheet and data export</li></ul></div>
+            <div>
+              <h4><span data-icon="user"></span>Key Contributions</h4><p>Built a Java-based processing service integrated with a local Large Language Model (LLM) to parse unstructured text into clean JSON records stored in a relational database.</p>
+              <h4 style="margin-top:1.2rem"><span data-icon="award"></span>Skills Gained</h4><p>Distributed application development, LLM integration, prompt engineering and data processing.</p>
+            </div>
+          </div>
+          <div class="case-media case-media-single">
+            <button class="zoomable" type="button" data-lightbox="masakgram" data-caption="MasakGramPrompt: Batch Run screen"><img src="assets/projects/masakgram-batch-run.png" alt="MasakGramPrompt Batch Run screen with model selection, prompting techniques and execution status table"><span class="zoom-hint" data-icon="expand"></span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>
